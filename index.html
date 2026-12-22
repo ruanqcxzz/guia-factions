@@ -1,0 +1,584 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Guia do Factions</title>
+
+<style>
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* IMAGEM DE FUNDO DO VÍDEO */
+
+    background:
+        linear-gradient(
+            rgba(10, 15, 12, 0.78),
+            rgba(10, 15, 12, 0.88)
+        ),
+        url('https://img.youtube.com/vi/TexudbpYHR4/hqdefault.jpg')
+        center center / cover fixed no-repeat;
+
+    color: #e8eee8;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: rgba(23, 37, 26, 0.88);
+    padding: 35px 15px;
+    text-align: center;
+    border-bottom: 2px solid #4caf50;
+}
+
+header h1 {
+    color: #65dc72;
+    font-size: 36px;
+}
+
+header p {
+    color: #c4d5c5;
+    margin-top: 8px;
+}
+
+/* MENU */
+
+nav {
+    background: rgba(20, 35, 23, 0.95);
+    padding: 14px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #4caf50;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #4caf50;
+    color: #101510;
+}
+
+/* CONTEÚDO */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+section {
+    background: rgba(26, 36, 27, 0.94);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #426044;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    scroll-margin-top: 85px;
+}
+
+h2 {
+    color: #65dc72;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #3d6541;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #a1e9a7;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul {
+    margin: 10px 0 15px 25px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+/* CAIXAS DE DICAS */
+
+.dica {
+    background: rgba(37, 59, 40, 0.95);
+    border-left: 4px solid #65dc72;
+    padding: 15px;
+    margin-top: 18px;
+    border-radius: 5px;
+}
+
+.alerta {
+    background: rgba(59, 48, 32, 0.95);
+    border-left: 4px solid #e8ae4c;
+    padding: 15px;
+    margin-top: 18px;
+    border-radius: 5px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: rgba(23, 37, 26, 0.95);
+    text-align: center;
+    padding: 25px;
+    color: #a9b9aa;
+    border-top: 2px solid #4caf50;
+}
+
+.topo {
+    display: inline-block;
+    margin-top: 15px;
+    color: #65dc72;
+    text-decoration: none;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CABEÇALHO -->
+
+<header id="inicio">
+
+    <h1>⛏ Guia do Factions</h1>
+
+    <p>
+        Aprenda a jogar, construir sua base e dominar o servidor!
+    </p>
+
+</header>
+
+<!-- MENU DE NAVEGAÇÃO -->
+
+<nav>
+
+    <a href="#inicio">Início</a>
+
+    <a href="#comeco">Começar</a>
+
+    <a href="#faccao">Criar facção</a>
+
+    <a href="#poder">Sistema de poder</a>
+
+    <a href="#base">Bases e defesa</a>
+
+    <a href="#invasoes">Invasões</a>
+
+    <a href="#economia">Economia</a>
+
+</nav>
+
+<main>
+
+<!-- COMEÇANDO -->
+
+<section id="comeco">
+
+    <h2>1. Como começar no Factions</h2>
+
+    <p>
+        Quando você entra pela primeira vez em um servidor Factions,
+        é importante começar com calma e conseguir recursos para
+        construir sua primeira base. Não adianta querer enfrentar
+        outras facções sem antes estar preparado.
+    </p>
+
+    <h3>Primeiros passos</h3>
+
+    <ul>
+        <li>Explore o mapa e procure lugares para conseguir recursos.</li>
+        <li>Vá minerar para encontrar materiais importantes.</li>
+        <li>Consiga madeira, pedra, ferro e outros itens úteis.</li>
+        <li>Faça plantações para começar a produzir recursos.</li>
+        <li>Guarde seus itens importantes em um local seguro.</li>
+    </ul>
+
+    <h3>Plantações para começar</h3>
+
+    <p>
+        Uma das maneiras de começar a economia é fazer plantações.
+        A cana-de-açúcar e a melancia são exemplos de plantações
+        utilizadas em muitos servidores. Elas podem ser vendidas
+        para conseguir dinheiro e comprar outros recursos.
+    </p>
+
+    <div class="dica">
+        <strong>Dica:</strong> não gaste todos os seus recursos no começo.
+        Primeiro consiga materiais, organize seus itens e prepare
+        uma estrutura para evoluir.
+    </div>
+
+</section>
+
+<!-- CRIAR FACÇÃO -->
+
+<section id="faccao">
+
+    <h2>2. Como criar uma facção</h2>
+
+    <p>
+        A facção é um grupo de jogadores que se juntam para jogar,
+        construir uma base, proteger seus territórios e competir
+        contra outras equipes.
+    </p>
+
+    <p>
+        Normalmente, não existe uma quantidade mínima de jogadores
+        para criar uma facção. Você pode começar sozinho, jogar
+        com amigos ou formar uma equipe para tentar dominar o servidor.
+    </p>
+
+    <h3>Recrutando jogadores</h3>
+
+    <p>
+        Depois de criar sua facção, você pode convidar outros jogadores
+        para participar. Uma equipe organizada consegue dividir tarefas,
+        conseguir recursos mais rapidamente e proteger melhor a base.
+    </p>
+
+    <h3>Quantidade de integrantes</h3>
+
+    <p>
+        O limite de jogadores depende das regras do servidor.
+        Existem servidores que permitem equipes de 10, 12 ou até
+        15 jogadores.
+    </p>
+
+    <ul>
+        <li>Mineradores: procuram recursos.</li>
+        <li>Construtores: ajudam a montar e melhorar a base.</li>
+        <li>Defensores: protegem a base e os spawners.</li>
+        <li>Responsáveis pela economia: organizam vendas e compras.</li>
+    </ul>
+
+    <div class="dica">
+        <strong>Dica:</strong> escolha jogadores de confiança.
+        Uma facção forte precisa de organização e cooperação.
+    </div>
+
+</section>
+
+<!-- SISTEMA DE PODER -->
+
+<section id="poder">
+
+    <h2>3. Sistema de poder e território</h2>
+
+    <p>
+        O poder é um dos sistemas mais importantes do Factions.
+        Cada jogador possui uma quantidade de poder, e os pontos
+        dos integrantes são somados para formar o poder total da facção.
+    </p>
+
+    <p>
+        A quantidade de poder pode variar de acordo com o servidor.
+        Em alguns casos, os jogadores possuem 3 ou 5 pontos de poder,
+        enquanto outros servidores podem utilizar valores diferentes.
+    </p>
+
+    <h3>Para que serve o poder?</h3>
+
+    <p>
+        O poder é utilizado para determinar quanto território uma
+        facção consegue manter. Esses territórios são terrenos
+        protegidos pela facção, geralmente chamados de claims.
+    </p>
+
+    <h3>O que acontece quando alguém morre?</h3>
+
+    <p>
+        Dependendo das regras do servidor, quando um jogador morre,
+        ele pode perder pontos de poder. Com isso, o poder total
+        da facção pode diminuir.
+    </p>
+
+    <p>
+        Se o poder da facção ficar abaixo do necessário para manter
+        seus territórios, outras facções podem ter a oportunidade
+        de dominar esses terrenos.
+    </p>
+
+    <h3>Exemplo de perda de território</h3>
+
+    <p>
+        Imagine que uma facção possui aproximadamente 65 ou 66 pontos
+        de poder e utiliza esse poder para manter seus terrenos.
+        Se os integrantes morrerem e o poder diminuir demais,
+        a facção poderá ficar vulnerável.
+    </p>
+
+    <div class="alerta">
+
+        <strong>Atenção:</strong> dependendo das regras do servidor,
+        ao ficar com poder insuficiente, a facção pode perder territórios.
+        Em alguns casos, isso pode incluir a base e os spawners,
+        exigindo que os jogadores comecem praticamente do zero.
+
+    </div>
+
+    <div class="dica">
+
+        <strong>Dica:</strong> evite mortes desnecessárias, mantenha
+        sua equipe ativa e acompanhe o poder total da facção.
+
+    </div>
+
+</section>
+
+<!-- BASES E DEFESA -->
+
+<section id="base">
+
+    <h2>4. Bases e defesa</h2>
+
+    <p>
+        A base é um dos lugares mais importantes de uma facção.
+        É nela que os jogadores guardam seus itens, organizam
+        seus recursos e protegem seus spawners.
+    </p>
+
+    <h3>Construindo uma base</h3>
+
+    <p>
+        As bases podem ser construídas utilizando diferentes blocos.
+        Em muitos servidores, os jogadores procuram materiais resistentes
+        para dificultar as invasões.
+    </p>
+
+    <p>Alguns exemplos de blocos utilizados são:</p>
+
+    <ul>
+        <li>Bedrock, quando permitido pelo servidor.</li>
+        <li>End Stone.</li>
+        <li>Pedra.</li>
+        <li>Madeira, em algumas construções e estruturas internas.</li>
+    </ul>
+
+    <h3>Protegendo os spawners</h3>
+
+    <p>
+        Os spawners são blocos muito importantes porque podem gerar
+        criaturas automaticamente. Eles são utilizados para conseguir
+        recursos e desenvolver a economia da facção.
+    </p>
+
+    <p>
+        Por serem valiosos, precisam ficar protegidos dentro da base.
+        Uma facção deve organizar suas construções para dificultar
+        que outros jogadores consigam alcançar esses blocos.
+    </p>
+
+    <h3>Canhões e resistência</h3>
+
+    <p>
+        Em alguns servidores, os jogadores utilizam canhões para
+        tentar destruir as defesas das bases adversárias.
+        Por isso, é importante escolher materiais resistentes
+        e planejar bem a construção.
+    </p>
+
+    <p>
+        A End Stone e a Bedrock são exemplos de blocos que podem
+        ser utilizados nas defesas, conforme as regras e limitações
+        de cada servidor.
+    </p>
+
+    <div class="dica">
+
+        <strong>Dica:</strong> não deixe todos os seus itens importantes
+        desorganizados. Planeje sua base e proteja os recursos
+        que serão mais difíceis de conseguir novamente.
+
+    </div>
+
+</section>
+
+<!-- INVASÕES -->
+
+<section id="invasoes">
+
+    <h2>5. Invasões</h2>
+
+    <p>
+        As invasões acontecem quando uma facção tenta atacar
+        ou conquistar o território de outra. É uma das partes
+        mais competitivas do Factions.
+    </p>
+
+    <h3>Preparação</h3>
+
+    <p>
+        Antes de participar de uma invasão, a equipe precisa
+        conseguir equipamentos, organizar seus integrantes
+        e conhecer as regras do servidor.
+    </p>
+
+    <ul>
+        <li>Prepare seus equipamentos.</li>
+        <li>Organize os integrantes da equipe.</li>
+        <li>Verifique as regras de invasão.</li>
+        <li>Proteja seus próprios territórios.</li>
+        <li>Evite perder recursos sem necessidade.</li>
+    </ul>
+
+    <h3>Defendendo sua facção</h3>
+
+    <p>
+        Não basta apenas atacar outras equipes. Também é necessário
+        proteger a própria base, acompanhar o poder da facção
+        e evitar que os adversários consigam conquistar seus terrenos.
+    </p>
+
+    <div class="alerta">
+
+        <strong>Importante:</strong> quando uma facção fica com poder
+        insuficiente, pode perder seus territórios. Dependendo das
+        regras do servidor, isso pode resultar na perda da base
+        e dos spawners, fazendo com que a equipe tenha que recomeçar.
+
+    </div>
+
+</section>
+
+<!-- ECONOMIA -->
+
+<section id="economia">
+
+    <h2>6. Economia no Factions</h2>
+
+    <p>
+        A economia é fundamental para o crescimento de uma facção.
+        Com dinheiro, os jogadores podem comprar materiais,
+        equipamentos e outros recursos disponíveis no servidor.
+    </p>
+
+    <h3>Como conseguir dinheiro?</h3>
+
+    <ul>
+        <li>Vendendo plantações, como cana-de-açúcar e melancia.</li>
+        <li>Vendendo itens conseguidos durante a mineração.</li>
+        <li>Utilizando farms disponíveis no servidor.</li>
+        <li>Produzindo recursos com spawners.</li>
+        <li>Participando de atividades que oferecem recompensas.</li>
+    </ul>
+
+    <h3>Como utilizar o dinheiro?</h3>
+
+    <p>
+        O dinheiro pode ser utilizado para comprar itens que ajudam
+        no desenvolvimento da facção, melhorar equipamentos,
+        adquirir materiais para a base e investir na produção
+        de recursos.
+    </p>
+
+    <h3>Organizando a economia</h3>
+
+    <p>
+        Uma boa facção não deve gastar todo o dinheiro de uma vez.
+        É importante guardar uma parte para situações de emergência,
+        melhorias na base e reposição de equipamentos.
+    </p>
+
+    <div class="dica">
+
+        <strong>Dica:</strong> uma economia bem organizada ajuda
+        a facção a crescer e a se preparar para os desafios
+        do servidor.
+
+    </div>
+
+</section>
+
+<!-- CONCLUSÃO -->
+
+<section>
+
+    <h2>7. Conclusão</h2>
+
+    <p>
+        Para ter sucesso no Factions, é necessário ter paciência,
+        organização e trabalho em equipe. Comece conseguindo recursos,
+        construa sua base, desenvolva sua economia e recrute jogadores
+        de confiança.
+    </p>
+
+    <p>
+        Lembre-se de que o poder é essencial para manter os territórios
+        e que perder a base pode significar ter que começar novamente.
+        Por isso, proteja seus integrantes, seus recursos e sua facção.
+    </p>
+
+    <p>
+        Com planejamento e dedicação, sua equipe poderá evoluir,
+        defender seus terrenos e se tornar uma das facções mais fortes
+        do servidor!
+    </p>
+
+</section>
+
+</main>
+
+<!-- RODAPÉ -->
+
+<footer>
+
+    <p>⛏ Guia do Factions</p>
+
+    <p>Aprenda, construa, proteja e evolua!</p>
+
+    <a class="topo" href="#inicio">
+        Voltar ao início ↑
+    </a>
+
+</footer>
+
+</body>
+</html>
